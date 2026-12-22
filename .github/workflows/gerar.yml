@@ -12,10 +12,10 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.7'
-      - run: unzip 
+      - run: unzip *v6.[Zz]ip -d p
       - name: Compilar
         working-directory: p
-        run: |- run: unzip VRBoxQuest_v6.zip -d p
+        run: |
           D=app/src/main/assets/mp
           mkdir -p $D three
           npm pack @mediapipe/tasks-vision@0.10.14 three@0.149.0
